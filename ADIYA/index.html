@@ -1,0 +1,49 @@
+<!-- Header + Logo -->
+<header class="top">
+  <img class="logo" src="https://i.ibb.co/7t9QsbPK/logo.png" alt="ADIYA logo">
+  <div class="title-area">
+    <h1>ADIYA</h1>
+    <div class="subtitle">Your AI companion</div>
+  </div>
+  <div id="login-area">
+    <button id="login-btn">Sign in with Google</button>
+  </div>
+  <div id="user-area" style="display:none;">
+    <span id="user-name"></span>
+    <button id="logout-btn">Logout</button>
+  </div>
+</header>
+
+<!-- Main -->
+<main class="main">
+  <section class="left">
+    <div class="card">
+      <input id="queryInput" placeholder="Ask ADIYA anything (text or press mic)" />
+      <div class="controls">
+        <button id="micBtn">🎙️</button>
+        <button id="askBtn">ᯓ➤</button>
+        <button id="imgBtn">🏞️</button>
+      </div>
+      <div id="status" class="status">Ready</div>
+    </div>
+
+    <div class="card chat-card">
+      <div id="chatLog" class="chat-log"></div>
+    </div>
+  </section>
+
+  <aside class="right">
+    <div class="card images-card">
+      <h3>Images</h3>
+      <div id="imagesGrid" class="images-grid"></div>
+    </div>
+
+    <div class="card logs-card">
+      <h3>Local Logs</h3>
+      <div id="localLogs" class="local-logs"></div>
+      <button id="clearLogs">Clear</button>
+    </div>
+  </aside>
+</main>
+
+<footer class="footer">Soft gray theme — Minion Variable Concept</footer>
